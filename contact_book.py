@@ -5,7 +5,6 @@
 # Create a dictionary to store contacts and phone numbers
 contacts = {}
 
-
 # 1. Function to add a contact
 def add_contact(contacts):
 
@@ -35,7 +34,7 @@ def add_contact(contacts):
 
 # 2. Function to view all contacts
 def view_contacts(contacts):
-
+    # Check if the contact list is empty
     if not contacts:
         print("Your contact list is empty.")
 

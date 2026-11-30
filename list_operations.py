@@ -17,3 +17,5 @@ print("List after removing a number:", numbers)
 # Reverse the list
 numbers.reverse()
 print("Reversed list:", numbers)
+
+
